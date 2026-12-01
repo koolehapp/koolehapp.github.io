@@ -7,7 +7,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const outDir = path.join(rootDir, 'dist');
 
-process.env.VITE_BASE = process.env.VITE_BASE || '/front/';
+process.env.VITE_BASE = process.env.VITE_BASE;
 
 await build({ root: rootDir, base: process.env.VITE_BASE });
 
