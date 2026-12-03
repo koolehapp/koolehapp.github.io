@@ -17,6 +17,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      VITE_API_URL: ${{ vars.VITE_API_URL || 'https://school-back-six.vercel.app/api/' }}
+      VITE_GOOGLE_CLIENT_ID: ${{ vars.VITE_GOOGLE_CLIENT_ID || '578903563041-nhvi73o5uqloisj40vq2pa2qrcc6jo4i.apps.googleusercontent.com' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
